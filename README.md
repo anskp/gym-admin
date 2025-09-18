@@ -2,6 +2,9 @@
 
 A modern React-based admin dashboard for gym management, built with Vite, Tailwind CSS, and React Router. This project has been converted from a Next.js TypeScript application to a React JavaScript application.
 
+## Live Demo 
+url: https://gym-admin-gray.vercel.app/
+
 ## Features
 
 - 🏠 **Dashboard Overview** - Key metrics and recent activity
